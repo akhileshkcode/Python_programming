@@ -1,0 +1,29 @@
+1. Language -  Means (and a tool) for expressing and recording thoughts
+
+2. Natural language
+    - A natural language or ordinary language is a language that occurs organically in a human community by a process of use, repetition, and change and in forms such as written, spoken and signed.
+
+3.  Programming language
+    - A programming language is an artificial language for expressing computer programs.
+
+4. Machine language 
+    - Language of computers
+    - Developed by human
+    - Machine language is a low-level programming language that is understood by computers. Machine language is made up of binary bits 0 and 1.
+
+5. Instruction List 
+    - A complete set of known commands
+    - Different types of computers may vary depending on the size of their ILs, and the instructions could be completely different in different models.
+
+
+## What Makes a language
+
+- Alphabets : A,B,C,D = Machine language
+- lexis : Set of word
+- Syntex : Rules determine if a certain string of words forms a valid sentence
+- Semantics : Rules determining if a certain phrase makes sense
+
+- High Level language : A language in which humans can write their programs and a language that computers may use to execute the programs, one that is far more complex than machine language and yet far simpler than natural language.
+
+- Source Code : Program written in a high-level programming 
+- Source File : file containing the source code
