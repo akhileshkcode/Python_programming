@@ -27,3 +27,20 @@
 
 - Source Code : Program written in a high-level programming 
 - Source File : file containing the source code
+
+- To convert High level language to Machine language
+- Two Ways:
+    1. Compiler
+        - Convert all the code in once
+        - Convesion is before running the ecode
+        - User dont need to have the Compiler
+        - Compile seperately for different IS/IL
+        E.g : C,Java,C++
+
+    2. Interpreter
+        - Convert one command at a time
+        - Conversion happens during the code running
+        - User must have the Interpreter
+        - Slow : Read->Compile->Execute ( for every command)
+        E.g: Pyhton, Javascript
+ 
